@@ -1,0 +1,10 @@
+repositories:
+  - name: local
+    url: file://./charts/app
+
+releases:
+  - name: mcp-server
+    chart: ./charts/app
+    namespace: default
+    values:
+      - values.yaml
